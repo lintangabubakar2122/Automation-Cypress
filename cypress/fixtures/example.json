@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Sample Product",
+      "price": 19.99
+    }
+  ],
+  "user": {
+    "email": "test@example.com",
+    "name": "Test User"
+  }
+}
